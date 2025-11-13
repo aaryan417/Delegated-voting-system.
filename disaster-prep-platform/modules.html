@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Learning Modules for Disaster Preparedness">
+  <title>Learning Modules - DisasterPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">Loading Modules...</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>DisasterPrep</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="home">Home</a></li>
+        <li><a href="modules.html" data-translate="modules">Learning Modules</a></li>
+        <li><a href="alerts.html" data-translate="alerts">Real-time Alerts</a></li>
+        <li><a href="drills.html" data-translate="drills">Virtual Drills</a></li>
+        <li><a href="games.html" data-translate="games">Games</a></li>
+        <li><a href="emergency.html" data-translate="emergency">Emergency</a></li>
+        <li><button class="theme-toggle">🌙</button></li>
+        <li><button class="language-toggle">हिंदी</button></li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>📚 Learning Modules</h1>
+      <p>Master disaster preparedness through interactive lessons and quizzes</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Progress Section -->
+    <section class="section-title">
+      <h2>Your Learning Progress</h2>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 0%"></div>
+      </div>
+      <p class="progress-text">0% Complete (0/0)</p>
+    </section>
+
+    <!-- Modules Grid -->
+    <div id="modules-container" class="cards-grid">
+      <!-- Modules will be loaded dynamically by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Module Modal -->
+  <div id="module-modal" class="modal">
+    <div class="modal-content" style="max-width: 900px;">
+      <div class="modal-header">
+        <h2 id="modal-module-title" class="modal-title">Module Title</h2>
+        <button class="modal-close" onclick="closeModule()">&times;</button>
+      </div>
+      
+      <div class="modal-body">
+        <!-- Video Section -->
+        <div id="modal-video-container"></div>
+        
+        <!-- Content Section -->
+        <div style="margin: 2rem 0;">
+          <h3>About This Module</h3>
+          <p id="modal-module-content"></p>
+        </div>
+        
+        <!-- Quiz Section -->
+        <div id="quiz-container">
+          <!-- Quiz will be loaded dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>DisasterPrep is dedicated to educating communities about disaster preparedness and emergency response.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="modules.html">Learning Modules</a></li>
+          <li><a href="alerts.html">Alerts</a></li>
+          <li><a href="drills.html">Virtual Drills</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 info@disasterprep.org</p>
+        <p>📞 1-800-PREPARE</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Emergency Guides</a></li>
+          <li><a href="#">Safety Checklists</a></li>
+          <li><a href="#">Training Videos</a></li>
+          <li><a href="#">Community Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 DisasterPrep Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Voice Assistant Button -->
+  <button class="voice-btn" title="Voice Assistant">🎤</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

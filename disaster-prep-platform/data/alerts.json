@@ -1,0 +1,68 @@
+[
+  {
+    "id": "alert1",
+    "type": "earthquake",
+    "severity": "high",
+    "location": "San Francisco, CA",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "message": "Magnitude 5.2 earthquake detected. Take cover immediately!",
+    "timestamp": "2025-11-13T10:30:00Z",
+    "active": true
+  },
+  {
+    "id": "alert2",
+    "type": "flood",
+    "severity": "medium",
+    "location": "Houston, TX",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "message": "Flash flood warning in effect. Avoid low-lying areas.",
+    "timestamp": "2025-11-13T09:15:00Z",
+    "active": true
+  },
+  {
+    "id": "alert3",
+    "type": "fire",
+    "severity": "high",
+    "location": "Los Angeles, CA",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "message": "Wildfire spreading rapidly. Evacuation orders issued for Zone 3.",
+    "timestamp": "2025-11-13T08:45:00Z",
+    "active": true
+  },
+  {
+    "id": "alert4",
+    "type": "hurricane",
+    "severity": "critical",
+    "location": "Miami, FL",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "message": "Category 4 hurricane approaching. Mandatory evacuation in coastal areas.",
+    "timestamp": "2025-11-13T07:00:00Z",
+    "active": true
+  },
+  {
+    "id": "alert5",
+    "type": "tornado",
+    "severity": "high",
+    "location": "Oklahoma City, OK",
+    "lat": 35.4676,
+    "lng": -97.5164,
+    "message": "Tornado warning. Seek shelter in basement or interior room immediately.",
+    "timestamp": "2025-11-13T11:20:00Z",
+    "active": true
+  },
+  {
+    "id": "alert6",
+    "type": "tsunami",
+    "severity": "medium",
+    "location": "Honolulu, HI",
+    "lat": 21.3099,
+    "lng": -157.8581,
+    "message": "Tsunami watch in effect. Move to higher ground as precaution.",
+    "timestamp": "2025-11-13T06:30:00Z",
+    "active": false
+  }
+]

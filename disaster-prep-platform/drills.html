@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Virtual Disaster Drills and Simulations">
+  <title>Virtual Drills - DisasterPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">Loading Drills...</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>DisasterPrep</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="home">Home</a></li>
+        <li><a href="modules.html" data-translate="modules">Learning Modules</a></li>
+        <li><a href="alerts.html" data-translate="alerts">Real-time Alerts</a></li>
+        <li><a href="drills.html" data-translate="drills">Virtual Drills</a></li>
+        <li><a href="games.html" data-translate="games">Games</a></li>
+        <li><a href="emergency.html" data-translate="emergency">Emergency</a></li>
+        <li><button class="theme-toggle">🌙</button></li>
+        <li><button class="language-toggle">हिंदी</button></li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>🎯 Virtual Disaster Drills</h1>
+      <p>Practice emergency response with interactive simulations</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Drill Types -->
+    <section class="section-title">
+      <h2>Choose Your Drill</h2>
+      <p>Select a disaster scenario to practice your emergency response</p>
+    </section>
+
+    <div class="cards-grid">
+      <!-- Earthquake Drill -->
+      <div class="card drill-type" data-drill="earthquake" style="cursor: pointer;">
+        <div class="card-icon">🏚️</div>
+        <h3>Earthquake Drill</h3>
+        <p>Practice Drop, Cover, and Hold On procedures during seismic activity</p>
+        <div class="card-meta">
+          <span>⏱️ 3-5 minutes</span>
+          <span class="badge badge-warning">Intermediate</span>
+        </div>
+        <button class="btn btn-primary">Start Drill</button>
+      </div>
+
+      <!-- Flood Drill -->
+      <div class="card drill-type" data-drill="flood" style="cursor: pointer;">
+        <div class="card-icon">🌊</div>
+        <h3>Flood Evacuation Drill</h3>
+        <p>Learn proper evacuation procedures during rising water levels</p>
+        <div class="card-meta">
+          <span>⏱️ 4-6 minutes</span>
+          <span class="badge badge-danger">Advanced</span>
+        </div>
+        <button class="btn btn-primary">Start Drill</button>
+      </div>
+
+      <!-- Fire Drill -->
+      <div class="card drill-type" data-drill="fire" style="cursor: pointer;">
+        <div class="card-icon">🔥</div>
+        <h3>Fire Evacuation Drill</h3>
+        <p>Practice safe evacuation routes and fire safety procedures</p>
+        <div class="card-meta">
+          <span>⏱️ 2-4 minutes</span>
+          <span class="badge badge-success">Beginner</span>
+        </div>
+        <button class="btn btn-primary">Start Drill</button>
+      </div>
+
+      <!-- Tornado Drill -->
+      <div class="card drill-type" data-drill="tornado" style="cursor: pointer;">
+        <div class="card-icon">🌪️</div>
+        <h3>Tornado Shelter Drill</h3>
+        <p>Learn how to quickly find shelter during tornado warnings</p>
+        <div class="card-meta">
+          <span>⏱️ 2-3 minutes</span>
+          <span class="badge badge-warning">Intermediate</span>
+        </div>
+        <button class="btn btn-primary">Start Drill</button>
+      </div>
+    </div>
+
+    <!-- Drill Benefits -->
+    <section class="section-title mt-4">
+      <h2>Why Practice Drills?</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h4>🧠 Build Muscle Memory</h4>
+          <p>Regular practice helps you react automatically during real emergencies</p>
+        </div>
+        <div class="card">
+          <h4>⚡ Reduce Response Time</h4>
+          <p>Familiarity with procedures leads to faster, more effective action</p>
+        </div>
+        <div class="card">
+          <h4>😌 Decrease Panic</h4>
+          <p>Knowing what to do reduces fear and anxiety during disasters</p>
+        </div>
+        <div class="card">
+          <h4>👨‍👩‍👧‍👦 Protect Your Family</h4>
+          <p>Share your knowledge and practice together as a family</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drill Statistics -->
+    <section class="section-title mt-4">
+      <h2>Your Drill History</h2>
+      <div class="cards-grid">
+        <div class="card text-center">
+          <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">0</div>
+          <p>Drills Completed</p>
+        </div>
+        <div class="card text-center">
+          <div style="font-size: 3rem; color: var(--success-color); font-weight: bold;">0:00</div>
+          <p>Total Practice Time</p>
+        </div>
+        <div class="card text-center">
+          <div style="font-size: 3rem; color: var(--warning-color); font-weight: bold;">0</div>
+          <p>Badges Earned</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Drill Modal -->
+  <div id="drill-modal" class="modal">
+    <div class="modal-content" style="max-width: 900px;">
+      <div class="modal-header">
+        <h2 id="drill-title" class="modal-title">Drill Simulation</h2>
+        <button class="modal-close" onclick="closeDrill()">&times;</button>
+      </div>
+      
+      <div class="modal-body">
+        <!-- Drill Scene -->
+        <div class="drill-simulator">
+          <div id="drill-scene" class="drill-scene"></div>
+          
+          <!-- Timer -->
+          <div id="drill-timer" class="drill-timer">00:00</div>
+          
+          <!-- Controls -->
+          <div class="drill-controls">
+            <button id="start-drill" class="btn btn-success">▶️ Start</button>
+            <button id="pause-drill" class="btn btn-warning" disabled>⏸️ Pause</button>
+            <button id="reset-drill" class="btn btn-danger">🔄 Reset</button>
+          </div>
+          
+          <!-- Safety Tips -->
+          <div id="drill-tips" class="drill-tips">
+            <h4>Safety Tips:</h4>
+            <p>Tips will appear here during the drill...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>DisasterPrep is dedicated to educating communities about disaster preparedness and emergency response.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="modules.html">Learning Modules</a></li>
+          <li><a href="alerts.html">Alerts</a></li>
+          <li><a href="drills.html">Virtual Drills</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 info@disasterprep.org</p>
+        <p>📞 1-800-PREPARE</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Emergency Guides</a></li>
+          <li><a href="#">Safety Checklists</a></li>
+          <li><a href="#">Training Videos</a></li>
+          <li><a href="#">Community Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 DisasterPrep Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Voice Assistant Button -->
+  <button class="voice-btn" title="Voice Assistant">🎤</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

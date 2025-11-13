@@ -1,0 +1,158 @@
+[
+  {
+    "id": "earthquake",
+    "title": "Earthquake Safety",
+    "description": "Learn how to stay safe during and after an earthquake",
+    "icon": "🏚️",
+    "duration": "15 min",
+    "videoUrl": "https://www.youtube.com/embed/BLEPakj1YTY",
+    "content": "Earthquakes can strike without warning. Key safety measures include Drop, Cover, and Hold On. Stay away from windows and heavy objects that could fall.",
+    "quiz": [
+      {
+        "question": "What should you do first when an earthquake starts?",
+        "options": ["Run outside", "Drop, Cover, and Hold On", "Stand in a doorway", "Call emergency services"],
+        "correct": 1
+      },
+      {
+        "question": "Where is the safest place during an earthquake?",
+        "options": ["Under a sturdy table", "Near windows", "In an elevator", "On stairs"],
+        "correct": 0
+      },
+      {
+        "question": "After an earthquake, you should:",
+        "options": ["Use elevators", "Check for gas leaks", "Light candles immediately", "Stay inside always"],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "flood",
+    "title": "Flood Awareness",
+    "description": "Understanding flood risks and evacuation procedures",
+    "icon": "🌊",
+    "duration": "12 min",
+    "videoUrl": "https://www.youtube.com/embed/bAxyH3E8jxE",
+    "content": "Floods are among the most common natural disasters. Never walk or drive through flood waters. Just 6 inches of moving water can knock you down.",
+    "quiz": [
+      {
+        "question": "How much water can sweep away a vehicle?",
+        "options": ["6 inches", "12 inches", "24 inches", "36 inches"],
+        "correct": 1
+      },
+      {
+        "question": "During a flood warning, you should:",
+        "options": ["Wait and see", "Evacuate immediately", "Go to the basement", "Open all windows"],
+        "correct": 1
+      },
+      {
+        "question": "What should be in your flood emergency kit?",
+        "options": ["Heavy furniture", "Important documents in waterproof container", "Candles only", "Fresh flowers"],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "fire",
+    "title": "Fire Safety",
+    "description": "Fire prevention and emergency response techniques",
+    "icon": "🔥",
+    "duration": "10 min",
+    "videoUrl": "https://www.youtube.com/embed/kDdP8lfVZPo",
+    "content": "Fire can spread rapidly. Install smoke detectors, plan escape routes, and practice fire drills regularly. Remember: Get Out, Stay Out, Call for Help.",
+    "quiz": [
+      {
+        "question": "If your clothes catch fire, you should:",
+        "options": ["Run", "Stop, Drop, and Roll", "Jump in water", "Remove clothes immediately"],
+        "correct": 1
+      },
+      {
+        "question": "How often should you test smoke detectors?",
+        "options": ["Once a year", "Every 6 months", "Monthly", "Never"],
+        "correct": 2
+      },
+      {
+        "question": "In a fire, you should:",
+        "options": ["Use elevators", "Stay low and crawl", "Open all doors", "Hide in closets"],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "hurricane",
+    "title": "Hurricane Preparedness",
+    "description": "Preparing for and surviving hurricanes and cyclones",
+    "icon": "🌀",
+    "duration": "18 min",
+    "videoUrl": "https://www.youtube.com/embed/RQvBkVnvzPU",
+    "content": "Hurricanes bring strong winds, heavy rain, and storm surges. Board up windows, secure outdoor items, and evacuate if ordered by authorities.",
+    "quiz": [
+      {
+        "question": "What is the safest room during a hurricane?",
+        "options": ["Room with large windows", "Interior room without windows", "Garage", "Attic"],
+        "correct": 1
+      },
+      {
+        "question": "When should you evacuate for a hurricane?",
+        "options": ["When authorities order it", "After the storm starts", "Never evacuate", "Only if you want to"],
+        "correct": 0
+      },
+      {
+        "question": "Hurricane supplies should last for:",
+        "options": ["1 day", "3 days", "At least 7 days", "1 week"],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "tornado",
+    "title": "Tornado Safety",
+    "description": "Recognizing tornado warnings and taking shelter",
+    "icon": "🌪️",
+    "duration": "8 min",
+    "videoUrl": "https://www.youtube.com/embed/JXnGnr5XPnQ",
+    "content": "Tornadoes can form quickly. Seek shelter in a basement or interior room on the lowest floor. Stay away from windows and cover your head.",
+    "quiz": [
+      {
+        "question": "Best shelter during a tornado:",
+        "options": ["Basement or interior room", "Near windows", "In a car", "Outside"],
+        "correct": 0
+      },
+      {
+        "question": "A tornado watch means:",
+        "options": ["Tornado is happening", "Conditions are favorable for tornadoes", "All clear", "Evacuate immediately"],
+        "correct": 1
+      },
+      {
+        "question": "If caught outside during a tornado:",
+        "options": ["Lie flat in a ditch", "Climb a tree", "Run towards it", "Stand still"],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "tsunami",
+    "title": "Tsunami Awareness",
+    "description": "Understanding tsunami warnings and evacuation routes",
+    "icon": "🌊",
+    "duration": "14 min",
+    "videoUrl": "https://www.youtube.com/embed/Wx9vPv-T51I",
+    "content": "Tsunamis are caused by underwater earthquakes. If you feel a strong earthquake near the coast, move to higher ground immediately.",
+    "quiz": [
+      {
+        "question": "First sign of a tsunami:",
+        "options": ["Loud noise", "Water receding from shore", "Birds flying", "Clouds forming"],
+        "correct": 1
+      },
+      {
+        "question": "During a tsunami warning:",
+        "options": ["Go to the beach", "Move to higher ground", "Stay in coastal areas", "Go swimming"],
+        "correct": 1
+      },
+      {
+        "question": "Tsunamis can travel at speeds of:",
+        "options": ["10 mph", "50 mph", "500 mph", "1000 mph"],
+        "correct": 2
+      }
+    ]
+  }
+]

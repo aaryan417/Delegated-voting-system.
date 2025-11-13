@@ -1,0 +1,53 @@
+[
+  {
+    "id": "safe-spot",
+    "title": "Find the Safe Spot",
+    "description": "Click on safe areas during an earthquake simulation",
+    "icon": "🎯",
+    "type": "click",
+    "scenarios": [
+      {
+        "disaster": "earthquake",
+        "safeSpots": [
+          {"x": 20, "y": 30, "label": "Under Table"},
+          {"x": 70, "y": 40, "label": "Doorway"},
+          {"x": 50, "y": 70, "label": "Corner"}
+        ],
+        "dangerSpots": [
+          {"x": 40, "y": 20, "label": "Window"},
+          {"x": 80, "y": 80, "label": "Bookshelf"},
+          {"x": 30, "y": 60, "label": "Hanging Light"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emergency-kit",
+    "title": "Emergency Kit Quiz",
+    "description": "Identify correct survival items for your emergency kit",
+    "icon": "🎒",
+    "type": "quiz",
+    "items": [
+      {"name": "Water bottles", "correct": true, "icon": "💧"},
+      {"name": "First aid kit", "correct": true, "icon": "🏥"},
+      {"name": "Flashlight", "correct": true, "icon": "🔦"},
+      {"name": "Radio", "correct": true, "icon": "📻"},
+      {"name": "Candles", "correct": false, "icon": "🕯️"},
+      {"name": "Matches", "correct": true, "icon": "🔥"},
+      {"name": "Non-perishable food", "correct": true, "icon": "🥫"},
+      {"name": "Fresh flowers", "correct": false, "icon": "🌸"},
+      {"name": "Whistle", "correct": true, "icon": "📢"},
+      {"name": "Important documents", "correct": true, "icon": "📄"},
+      {"name": "Cash", "correct": true, "icon": "💵"},
+      {"name": "Video games", "correct": false, "icon": "🎮"}
+    ]
+  },
+  {
+    "id": "evacuation-route",
+    "title": "Evacuation Route Challenge",
+    "description": "Find the fastest and safest evacuation route",
+    "icon": "🚪",
+    "type": "maze",
+    "difficulty": "medium"
+  }
+]

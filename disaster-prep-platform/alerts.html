@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Real-time Disaster Alerts and Warnings">
+  <title>Real-time Alerts - DisasterPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">Loading Alerts...</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>DisasterPrep</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="home">Home</a></li>
+        <li><a href="modules.html" data-translate="modules">Learning Modules</a></li>
+        <li><a href="alerts.html" data-translate="alerts">Real-time Alerts</a></li>
+        <li><a href="drills.html" data-translate="drills">Virtual Drills</a></li>
+        <li><a href="games.html" data-translate="games">Games</a></li>
+        <li><a href="emergency.html" data-translate="emergency">Emergency</a></li>
+        <li><button class="theme-toggle">🌙</button></li>
+        <li><button class="language-toggle">हिंदी</button></li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>🚨 Real-time Disaster Alerts</h1>
+      <p>Stay informed with live updates and location-based warnings</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Alert Controls -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+      <h2>Active Alerts</h2>
+      <div style="display: flex; gap: 1rem;">
+        <button class="btn btn-primary" onclick="loadAlertsPage()">🔄 Refresh</button>
+        <button class="btn btn-success" id="enable-notifications">🔔 Enable Notifications</button>
+      </div>
+    </div>
+
+    <!-- Alerts Container -->
+    <div id="alerts-container">
+      <!-- Alerts will be loaded dynamically -->
+    </div>
+
+    <!-- Map Section -->
+    <section class="section-title mt-4">
+      <h2>📍 Alert Map</h2>
+      <p>Visual representation of active disaster zones</p>
+      <div id="map"></div>
+    </section>
+
+    <!-- Alert Legend -->
+    <section class="section-title mt-4">
+      <h2>Alert Severity Levels</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 20px; height: 20px; background: #10b981; border-radius: 50%;"></div>
+            <div>
+              <h4>Low</h4>
+              <p>Monitor situation, no immediate action required</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 20px; height: 20px; background: #f59e0b; border-radius: 50%;"></div>
+            <div>
+              <h4>Medium</h4>
+              <p>Be prepared, follow safety guidelines</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 20px; height: 20px; background: #ef4444; border-radius: 50%;"></div>
+            <div>
+              <h4>High</h4>
+              <p>Take immediate action, seek shelter</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 20px; height: 20px; background: #8b0000; border-radius: 50%;"></div>
+            <div>
+              <h4>Critical</h4>
+              <p>Evacuate immediately, life-threatening situation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety Tips -->
+    <section class="section-title mt-4">
+      <h2>What to Do During an Alert</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h4>1️⃣ Stay Calm</h4>
+          <p>Don't panic. Take a deep breath and assess the situation.</p>
+        </div>
+        <div class="card">
+          <h4>2️⃣ Follow Instructions</h4>
+          <p>Listen to emergency broadcasts and follow official guidance.</p>
+        </div>
+        <div class="card">
+          <h4>3️⃣ Alert Others</h4>
+          <p>Inform family members and neighbors about the alert.</p>
+        </div>
+        <div class="card">
+          <h4>4️⃣ Prepare to Act</h4>
+          <p>Have your emergency kit ready and know your evacuation routes.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>DisasterPrep is dedicated to educating communities about disaster preparedness and emergency response.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="modules.html">Learning Modules</a></li>
+          <li><a href="alerts.html">Alerts</a></li>
+          <li><a href="drills.html">Virtual Drills</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 info@disasterprep.org</p>
+        <p>📞 1-800-PREPARE</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Emergency Guides</a></li>
+          <li><a href="#">Safety Checklists</a></li>
+          <li><a href="#">Training Videos</a></li>
+          <li><a href="#">Community Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 DisasterPrep Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Voice Assistant Button -->
+  <button class="voice-btn" title="Voice Assistant">🎤</button>
+
+  <script src="script.js"></script>
+  <script>
+    // Enable notifications button
+    document.getElementById('enable-notifications').addEventListener('click', () => {
+      if ('Notification' in window) {
+        Notification.requestPermission().then(permission => {
+          if (permission === 'granted') {
+            showNotification('Notifications enabled! You will receive alerts.', 'success');
+            new Notification('DisasterPrep Alerts', {
+              body: 'You will now receive real-time disaster alerts.',
+              icon: '🚨'
+            });
+          }
+        });
+      } else {
+        alert('Notifications not supported in your browser');
+      }
+    });
+  </script>
+</body>
+</html>

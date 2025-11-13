@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Educational Disaster Preparedness Games">
+  <title>Games - DisasterPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">Loading Games...</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>DisasterPrep</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="home">Home</a></li>
+        <li><a href="modules.html" data-translate="modules">Learning Modules</a></li>
+        <li><a href="alerts.html" data-translate="alerts">Real-time Alerts</a></li>
+        <li><a href="drills.html" data-translate="drills">Virtual Drills</a></li>
+        <li><a href="games.html" data-translate="games">Games</a></li>
+        <li><a href="emergency.html" data-translate="emergency">Emergency</a></li>
+        <li><button class="theme-toggle">🌙</button></li>
+        <li><button class="language-toggle">हिंदी</button></li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background: linear-gradient(135deg, #7c3aed, #a855f7);">
+    <div class="hero-content">
+      <h1>🎮 Educational Games</h1>
+      <p>Learn disaster preparedness through fun and interactive games</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Games Grid -->
+    <section class="section-title">
+      <h2>Available Games</h2>
+      <p>Test your knowledge and skills with these interactive challenges</p>
+    </section>
+
+    <div id="games-container" class="cards-grid">
+      <!-- Games will be loaded dynamically -->
+    </div>
+
+    <!-- Leaderboard -->
+    <section class="section-title mt-4">
+      <h2>🏆 Leaderboard</h2>
+      <p>Top scores from our community</p>
+      
+      <div class="leaderboard">
+        <div id="leaderboard-container">
+          <!-- Leaderboard will be loaded dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Benefits -->
+    <section class="section-title mt-4">
+      <h2>Why Play Our Games?</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div style="font-size: 3rem; text-align: center;">🧠</div>
+          <h4>Improve Knowledge Retention</h4>
+          <p>Interactive learning helps you remember important safety information better than passive reading</p>
+        </div>
+        
+        <div class="card">
+          <div style="font-size: 3rem; text-align: center;">⚡</div>
+          <h4>Quick Decision Making</h4>
+          <p>Games train you to make fast, correct decisions under pressure - crucial during emergencies</p>
+        </div>
+        
+        <div class="card">
+          <div style="font-size: 3rem; text-align: center;">🎯</div>
+          <h4>Practical Skills</h4>
+          <p>Practice real-world scenarios in a safe environment before facing actual emergencies</p>
+        </div>
+        
+        <div class="card">
+          <div style="font-size: 3rem; text-align: center;">👨‍👩‍👧‍👦</div>
+          <h4>Family Friendly</h4>
+          <p>Engage the whole family in learning about disaster preparedness together</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section-title mt-4">
+      <h2>🏅 Your Achievements</h2>
+      <div class="cards-grid">
+        <div class="card text-center">
+          <div style="font-size: 4rem;">🎯</div>
+          <h4>Beginner</h4>
+          <p>Complete your first game</p>
+          <span class="badge badge-info">Locked</span>
+        </div>
+        
+        <div class="card text-center">
+          <div style="font-size: 4rem;">⭐</div>
+          <h4>Quick Learner</h4>
+          <p>Score 80% or higher in any game</p>
+          <span class="badge badge-info">Locked</span>
+        </div>
+        
+        <div class="card text-center">
+          <div style="font-size: 4rem;">🏆</div>
+          <h4>Master</h4>
+          <p>Complete all games with perfect scores</p>
+          <span class="badge badge-info">Locked</span>
+        </div>
+        
+        <div class="card text-center">
+          <div style="font-size: 4rem;">👑</div>
+          <h4>Champion</h4>
+          <p>Reach top 3 on the leaderboard</p>
+          <span class="badge badge-info">Locked</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Tips -->
+    <section class="section-title mt-4">
+      <h2>💡 Game Tips</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h4>1. Take Your Time</h4>
+          <p>Don't rush! Read each question or scenario carefully before making a decision.</p>
+        </div>
+        
+        <div class="card">
+          <h4>2. Learn from Mistakes</h4>
+          <p>Wrong answers are learning opportunities. Review the correct answers to improve.</p>
+        </div>
+        
+        <div class="card">
+          <h4>3. Practice Regularly</h4>
+          <p>Play games multiple times to reinforce your knowledge and improve your scores.</p>
+        </div>
+        
+        <div class="card">
+          <h4>4. Share with Others</h4>
+          <p>Challenge friends and family to play. Learning together makes it more fun!</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Game Modal -->
+  <div id="game-modal" class="modal">
+    <div class="modal-content" style="max-width: 900px;">
+      <div class="modal-header">
+        <h2 id="game-title" class="modal-title">Game</h2>
+        <button class="modal-close" onclick="closeGame()">&times;</button>
+      </div>
+      
+      <div class="modal-body">
+        <div id="game-canvas" class="game-canvas">
+          <!-- Game content will be loaded dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>DisasterPrep is dedicated to educating communities about disaster preparedness and emergency response.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="modules.html">Learning Modules</a></li>
+          <li><a href="alerts.html">Alerts</a></li>
+          <li><a href="drills.html">Virtual Drills</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 info@disasterprep.org</p>
+        <p>📞 1-800-PREPARE</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Emergency Guides</a></li>
+          <li><a href="#">Safety Checklists</a></li>
+          <li><a href="#">Training Videos</a></li>
+          <li><a href="#">Community Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 DisasterPrep Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Voice Assistant Button -->
+  <button class="voice-btn" title="Voice Assistant">🎤</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

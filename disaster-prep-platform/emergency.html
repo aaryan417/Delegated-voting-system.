@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emergency Contacts and SOS Features">
+  <title>Emergency Contacts - DisasterPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader"></div>
+    <div class="loading-text">Loading Emergency Services...</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>DisasterPrep</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" data-translate="home">Home</a></li>
+        <li><a href="modules.html" data-translate="modules">Learning Modules</a></li>
+        <li><a href="alerts.html" data-translate="alerts">Real-time Alerts</a></li>
+        <li><a href="drills.html" data-translate="drills">Virtual Drills</a></li>
+        <li><a href="games.html" data-translate="games">Games</a></li>
+        <li><a href="emergency.html" data-translate="emergency">Emergency</a></li>
+        <li><button class="theme-toggle">🌙</button></li>
+        <li><button class="language-toggle">हिंदी</button></li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+    <div class="hero-content">
+      <h1>📞 Emergency Contacts</h1>
+      <p>Quick access to emergency services and your personal contacts</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- SOS Button -->
+    <section class="text-center" style="margin: 3rem 0;">
+      <h2>Emergency SOS</h2>
+      <p>Press the button below to send an SOS alert to all your emergency contacts</p>
+      <button id="sos-button" class="sos-button">SOS</button>
+      <p style="color: var(--text-secondary); margin-top: 1rem;">
+        <small>⚠️ Use only in real emergencies. This will alert all your contacts with your location.</small>
+      </p>
+    </section>
+
+    <!-- Emergency Services -->
+    <section class="section-title mt-4">
+      <h2>🚨 Emergency Services</h2>
+      <p>Verified emergency contact numbers</p>
+    </section>
+
+    <div id="emergency-grid" class="emergency-grid">
+      <!-- Emergency contacts will be loaded dynamically -->
+    </div>
+
+    <!-- Your Location -->
+    <section class="section-title mt-4">
+      <h2>📍 Your Location</h2>
+      <div class="card">
+        <div id="user-location">
+          <p>Detecting your location...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Emergency Contacts -->
+    <section class="section-title mt-4">
+      <h2>👥 Your Emergency Contacts</h2>
+      <p>Add trusted contacts who will be notified in case of emergency</p>
+      
+      <!-- Add Contact Form -->
+      <div class="card" style="max-width: 600px; margin: 2rem auto;">
+        <h3>Add New Contact</h3>
+        <form onsubmit="event.preventDefault(); addEmergencyContact();">
+          <div class="form-group">
+            <label class="form-label" for="contact-name">Name</label>
+            <input type="text" id="contact-name" class="form-input" placeholder="John Doe" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="contact-phone">Phone Number</label>
+            <input type="tel" id="contact-phone" class="form-input" placeholder="+1 (555) 123-4567" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="contact-relationship">Relationship</label>
+            <input type="text" id="contact-relationship" class="form-input" placeholder="Family, Friend, Neighbor" required>
+          </div>
+          
+          <button type="submit" class="btn btn-primary">Add Contact</button>
+        </form>
+      </div>
+      
+      <!-- Contacts List -->
+      <div id="user-contacts-list" class="cards-grid">
+        <!-- User contacts will be loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Emergency Preparedness Checklist -->
+    <section class="section-title mt-4">
+      <h2>✅ Emergency Preparedness Checklist</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h4>📦 Emergency Kit</h4>
+          <ul style="text-align: left; margin-left: 1.5rem;">
+            <li>Water (1 gallon per person per day)</li>
+            <li>Non-perishable food (3-day supply)</li>
+            <li>First aid kit</li>
+            <li>Flashlight and batteries</li>
+            <li>Radio (battery or hand-crank)</li>
+            <li>Whistle for signaling</li>
+            <li>Dust masks</li>
+            <li>Plastic sheeting and duct tape</li>
+          </ul>
+        </div>
+        
+        <div class="card">
+          <h4>📄 Important Documents</h4>
+          <ul style="text-align: left; margin-left: 1.5rem;">
+            <li>Identification (ID, passport)</li>
+            <li>Insurance policies</li>
+            <li>Bank account records</li>
+            <li>Medical records</li>
+            <li>Proof of address</li>
+            <li>Family emergency plan</li>
+            <li>Contact information</li>
+            <li>Store in waterproof container</li>
+          </ul>
+        </div>
+        
+        <div class="card">
+          <h4>💊 Medical Supplies</h4>
+          <ul style="text-align: left; margin-left: 1.5rem;">
+            <li>Prescription medications</li>
+            <li>Over-the-counter medicines</li>
+            <li>Bandages and gauze</li>
+            <li>Antiseptic wipes</li>
+            <li>Thermometer</li>
+            <li>Tweezers and scissors</li>
+            <li>Pain relievers</li>
+            <li>Medical alert tags</li>
+          </ul>
+        </div>
+        
+        <div class="card">
+          <h4>🔧 Tools & Supplies</h4>
+          <ul style="text-align: left; margin-left: 1.5rem;">
+            <li>Multi-purpose tool</li>
+            <li>Fire extinguisher</li>
+            <li>Matches in waterproof container</li>
+            <li>Paper and pencil</li>
+            <li>Cash and credit cards</li>
+            <li>Emergency blanket</li>
+            <li>Map of the area</li>
+            <li>Cell phone with chargers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Meeting Points -->
+    <section class="section-title mt-4">
+      <h2>🏠 Family Emergency Plan</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h4>Meeting Points</h4>
+          <p><strong>Primary:</strong> Front yard of your home</p>
+          <p><strong>Secondary:</strong> Neighborhood park or community center</p>
+          <p><strong>Out-of-Area:</strong> Relative's home in another city</p>
+        </div>
+        
+        <div class="card">
+          <h4>Communication Plan</h4>
+          <p><strong>Out-of-State Contact:</strong> Someone outside your area who can relay messages</p>
+          <p><strong>Group Chat:</strong> Set up a family emergency group</p>
+          <p><strong>Check-in Schedule:</strong> Agree on times to check in</p>
+        </div>
+        
+        <div class="card">
+          <h4>Evacuation Routes</h4>
+          <p><strong>Primary Route:</strong> Main road to highway</p>
+          <p><strong>Alternate Route:</strong> Back roads if main route blocked</p>
+          <p><strong>Destination:</strong> Pre-determined safe location</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>DisasterPrep is dedicated to educating communities about disaster preparedness and emergency response.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="modules.html">Learning Modules</a></li>
+          <li><a href="alerts.html">Alerts</a></li>
+          <li><a href="drills.html">Virtual Drills</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 info@disasterprep.org</p>
+        <p>📞 1-800-PREPARE</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Emergency Guides</a></li>
+          <li><a href="#">Safety Checklists</a></li>
+          <li><a href="#">Training Videos</a></li>
+          <li><a href="#">Community Forum</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 DisasterPrep Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Voice Assistant Button -->
+  <button class="voice-btn" title="Voice Assistant">🎤</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
